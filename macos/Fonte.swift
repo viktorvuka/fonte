@@ -8,6 +8,8 @@ struct FonteApp: App {
     @StateObject private var biblio = Bibliotheque()
     @StateObject private var catalogue = Catalogue()
 
+    init() { _ = MisesAJour.partagees }
+
     var body: some Scene {
         Window("Fonte", id: "principale") {
             Principale()
@@ -17,6 +19,11 @@ struct FonteApp: App {
         }
         .defaultSize(width: 1480, height: 900)
         .commands {
+            CommandGroup(after: .appInfo) {
+                if MisesAJour.partagees.disponibles {
+                    Button("Rechercher les mises à jour…") { MisesAJour.partagees.verifier() }
+                }
+            }
             CommandGroup(after: .newItem) {
                 Button("Ajouter un dossier…") { biblio.ajouterDossier() }.keyboardShortcut("o")
                 Button("Relire les dossiers") { biblio.reindexer() }.keyboardShortcut("r")

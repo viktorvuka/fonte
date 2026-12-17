@@ -15,7 +15,7 @@ if [ -z "$SDK" ]; then
     swiftc -sdk "$s" -typecheck -target arm64-apple-macos14 "$ESSAI" 2>/dev/null && { SDK=$s; break; }
   done
 fi
-swiftc -sdk "$SDK" -O -parse-as-library -target arm64-apple-macos14 "$ICI"/Fonte.swift "$ICI"/Bibliotheque.swift "$ICI"/Moteur.swift "$ICI"/Forme.swift "$ICI"/Auto.swift "$ICI"/Projets.swift "$ICI"/Planches.swift "$ICI"/Systeme.swift "$ICI"/Theme.swift "$ICI"/Catalogue.swift "$ICI"/Plateau.swift -o "$APP/Contents/MacOS/Fonte"
+swiftc -sdk "$SDK" -O -parse-as-library -target arm64-apple-macos14 "$ICI"/Fonte.swift "$ICI"/Bibliotheque.swift "$ICI"/Moteur.swift "$ICI"/Forme.swift "$ICI"/Auto.swift "$ICI"/Projets.swift "$ICI"/Planches.swift "$ICI"/Systeme.swift "$ICI"/Theme.swift "$ICI"/Catalogue.swift "$ICI"/Plateau.swift "$ICI"/MisesAJour.swift ${=FONTE_SWIFTFLAGS:-} -o "$APP/Contents/MacOS/Fonte"
 cp "$ICI/../affinity/"*.js "$APP/Contents/Resources/"
 cp "$ICI/icon/Fonte.icns" "$ICI/fonderies.json" "$APP/Contents/Resources/"
 cat > "$APP/Contents/Info.plist" <<PLIST
@@ -29,6 +29,7 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>CFBundleIconFile</key><string>Fonte</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1.0</string>
   <key>LSMinimumSystemVersion</key><string>14.0</string>
   <key>NSAppleEventsUsageDescription</key><string>Lire le fichier ouvert dans InDesign, Illustrator ou Photoshop pour activer ses polices.</string>
 </dict></plist>
