@@ -45,12 +45,12 @@ enum Decouverte: String, CaseIterable, Identifiable, Hashable {
     var id: String { rawValue }
     var nom: String {
         switch self {
-        case .suggestions: "Pour toi"
-        case .nouveautes: "Nouveautés"
-        case .tendances: "Tendances"
-        case .pepites: "Pépites"
-        case .fonderies: "Fonderies libres"
-        case .catalogue: "Tout le catalogue"
+        case .suggestions: L("Pour toi")
+        case .nouveautes: L("Nouveautés")
+        case .tendances: L("Tendances")
+        case .pepites: L("Pépites")
+        case .fonderies: L("Fonderies libres")
+        case .catalogue: L("Tout le catalogue")
         }
     }
     var icone: String {
@@ -140,7 +140,7 @@ final class Catalogue: ObservableObject {
             parNom = Dictionary(tout.enumerated().map { ($0.element.nom.lowercased(), $0.offset) }, uniquingKeysWith: { a, _ in a })
             chargement = false
             if tout.isEmpty {
-                bandeau = ("Le catalogue libre ne répond pas. Vérifiez la connexion.", { [weak self] in self?.bandeau = nil; self?.charger() })
+                bandeau = (L("Le catalogue libre ne répond pas. Vérifiez la connexion."), { [weak self] in self?.bandeau = nil; self?.charger() })
             }
         }
     }
@@ -436,7 +436,7 @@ final class Catalogue: ObservableObject {
 
     nonisolated private static func telechargerTout(_ l: Libre) async -> Result<String, Echec> {
         guard let fichiers = await resoudre(l), !fichiers.isEmpty else {
-            return .failure(Echec(message: "\(l.nom) : la liste des fichiers ne répond pas (\(l.origine)). Réessayez dans un moment."))
+            return .failure(Echec(message: L("%@ : la liste des fichiers ne répond pas (%@). Réessayez dans un moment.", l.nom, l.origine)))
         }
         let dossier = libresDossier.appendingPathComponent(nomSur(l.nom))
         try? FileManager.default.createDirectory(at: dossier, withIntermediateDirectories: true)
@@ -444,20 +444,20 @@ final class Catalogue: ObservableObject {
         for f in fichiers {
             guard let u = URL(string: f.url), let (d, r) = try? await URLSession.shared.data(from: u),
                   (r as? HTTPURLResponse)?.statusCode == 200 else {
-                return .failure(Echec(message: "\(l.nom) : un fichier n'a pas pu être téléchargé (\(f.url))."))
+                return .failure(Echec(message: L("%@ : un fichier n'a pas pu être téléchargé (%@).", l.nom, f.url)))
             }
             var nom = nomSur(u.lastPathComponent)
             if l.source == .fontsource { nom = nomSur(l.nom) + "-" + f.style.replacingOccurrences(of: " ", with: "-") + ".ttf" }
             let cible = dossier.appendingPathComponent(nom)
             do { try d.write(to: cible, options: .atomic) } catch {
-                return .failure(Echec(message: "\(l.nom) : écriture impossible dans \(dossier.path) (\(error.localizedDescription))."))
+                return .failure(Echec(message: L("%@ : écriture impossible dans %@ (%@).", l.nom, dossier.path, error.localizedDescription)))
             }
             if famille == nil { famille = Indexeur.decrire(cible).first?.famille }
         }
         let licence = "\(l.nom) — \(l.licence)\nSource : \(l.origine)\(l.page.map { " — " + $0.absoluteString } ?? "")\n" +
             (l.licence.hasPrefix("OFL") ? "SIL Open Font License 1.1 : https://openfontlicense.org\n" : "")
         try? licence.write(to: dossier.appendingPathComponent("LICENCE.txt"), atomically: true, encoding: .utf8)
-        guard let famille else { return .failure(Echec(message: "\(l.nom) : les fichiers reçus ne se lisent pas comme des polices.")) }
+        guard let famille else { return .failure(Echec(message: L("%@ : les fichiers reçus ne se lisent pas comme des polices.", l.nom))) }
         return .success(famille)
     }
 }

@@ -1,0 +1,152 @@
+/* Fonte — traduction anglaise. Clé : la phrase française. */
+
+/* Menus */
+"Rechercher les mises à jour…" = "Check for Updates…";
+"Ajouter un dossier…" = "Add Folder…";
+"Relire les dossiers" = "Rescan Folders";
+"Relire les projets" = "Rescan Projects";
+"Activer les polices d'un document…" = "Activate a Document's Fonts…";
+"Ouvrir Fonte" = "Open Fonte";
+"Quitter" = "Quit";
+"Rechercher" = "Search";
+
+/* Barre latérale */
+"Toutes" = "All";
+"Actives" = "Active";
+"Étoiles" = "Starred";
+"Automatiques" = "Automatic";
+"Habituelles" = "Frequent";
+"Accords" = "Pairings";
+"Découvrir" = "Discover";
+"Projets" = "Projects";
+"Projet" = "Project";
+"Collections" = "Collections";
+"Classes" = "Classes";
+"Nom" = "Name";
+"Nouvelle collection" = "New Collection";
+"Supprimer la collection" = "Delete Collection";
+"Activer ses polices" = "Activate Its Fonts";
+
+/* Découvrir */
+"Pour toi" = "For You";
+"Nouveautés" = "New";
+"Tendances" = "Trending";
+"Pépites" = "Hidden Gems";
+"Fonderies libres" = "Open Foundries";
+"Tout le catalogue" = "Full Catalogue";
+"Découvrir les polices libres" = "Discover Open Fonts";
+"Le catalogue libre ne répond pas. Vérifiez la connexion." = "The open catalogue isn't responding. Check your connection.";
+"Réessayer" = "Retry";
+"Fermer" = "Close";
+"Dans ta bibliothèque" = "In your library";
+"Dans la bibliothèque" = "In Library";
+"Page" = "Page";
+"Dessin %@" = "Designed by %@";
+"publiée en %@" = "published in %@";
+"Dans le catalogue libre" = "In the Open Catalogue";
+"Proches" = "Similar";
+"Pour l'accompagner" = "To Pair With";
+
+/* Classes */
+"Serif" = "Serif";
+"Mécane" = "Slab Serif";
+"Sans serif" = "Sans Serif";
+"Script" = "Script";
+"Mono" = "Mono";
+"Décorative" = "Display";
+"Symboles" = "Symbols";
+"Autres écritures" = "Other Scripts";
+"Non classée" = "Unclassified";
+
+/* Liste */
+"%d familles" = "%d families";
+"%lld familles" = "%lld families";
+"%d familles libres" = "%d open families";
+"%d accords" = "%d pairings";
+"%d styles" = "%d styles";
+"1 style" = "1 style";
+"%lld pt" = "%lld pt";
+"Texte d'aperçu" = "Preview text";
+"Vue" = "View";
+"Liste" = "List";
+"Grille" = "Grid";
+"Aucune famille choisie" = "No Family Selected";
+"Activée pour un document" = "Activated for a document";
+"Activer" = "Activate";
+"Désactiver" = "Deactivate";
+"Activer les %d" = "Activate %d";
+"Désactiver les %d" = "Deactivate %d";
+"Activer les %lld" = "Activate %lld";
+"Désactiver les %lld" = "Deactivate %lld";
+"Activer toute la vue (%lld)" = "Activate All in View (%lld)";
+"Désactiver toute la vue" = "Deactivate All in View";
+"Ajouter à la collection" = "Add to Collection";
+"Garder active" = "Keep Active";
+"Étoile" = "Star";
+"Retirer l'étoile" = "Remove Star";
+"Afficher dans le Finder" = "Show in Finder";
+"Introuvables : %@" = "Not found: %@";
+"Tout désactiver" = "Deactivate All";
+"Tout activer" = "Activate All";
+
+/* Fiche */
+"Fiche" = "Specimen";
+"Plateau" = "Board";
+"Plateau %d" = "Board %d";
+"Poser sur le plateau" = "Add to Board";
+"Retirer du plateau" = "Remove from Board";
+"Utilisée dans" = "Used in";
+"Texte" = "Text";
+"Glyphes" = "Glyphs";
+"Styles" = "Styles";
+"Tes accords" = "Your Pairings";
+"%d doc." = "%d doc.";
+"Variable" = "Variable";
+"Active" = "Active";
+"Active pour un document" = "Active for a document";
+"Cascade" = "Waterfall";
+"Paragraphe" = "Paragraph";
+"Ajouter" = "Add";
+"Portez ce vieux whisky au juge blond qui fume" = "Sphinx of black quartz, judge my vow";
+"Une lettre ne se lit jamais seule. Elle prend sa voix au contact des autres, dans le rythme d'un mot, la couleur d'une ligne, le gris d'un paragraphe. Choisir une police, c'est fixer ce ton avant même que le texte ne parle. Les chiffres 0123456789, les capitales ÉCRITES et la ponctuation (« », ; : ! ?) comptent autant que le reste." = "A letter is never read alone. It finds its voice next to the others, in the rhythm of a word, the colour of a line, the grey of a paragraph. Choosing a typeface sets that tone before the text has said anything. The figures 0123456789, the CAPITALS and the punctuation (“ ”, ; : ! ?) matter as much as the rest.";
+"%d caractères" = "%d characters";
+"Copié" = "Copied";
+"Lignes" = "Lines";
+"Superposition" = "Overlay";
+"À l'œuvre" = "In Use";
+
+/* Accords */
+"Accord gardé" = "Pairing Kept";
+"Garder l'accord" = "Keep Pairing";
+"Ne plus garder l'accord" = "Stop Keeping Pairing";
+"Activer les deux" = "Activate Both";
+"Employées ensemble dans %d documents" = "Used together in %d documents";
+
+/* Plateau */
+"Texte du projet" = "Project text";
+"Plateau vide" = "Empty Board";
+"Vider" = "Clear";
+"Voir la fiche" = "View Specimen";
+"Rechercher une famille" = "Search for a family";
+"Activer les polices de %@" = "Activate Fonts of %@";
+"Activation automatique" = "Automatic Activation";
+
+/* Réglages */
+"Dossiers" = "Folders";
+"Retirer" = "Remove";
+"Dossiers projets" = "Project Folders";
+"Ajouter un dossier projets…" = "Add Project Folder…";
+"Activer les polices du document au premier plan" = "Activate fonts of the frontmost document";
+"Autoriser Fonte dans Accessibilité…" = "Allow Fonte in Accessibility…";
+"Afficher le script Affinity" = "Show Affinity Script";
+"Familles" = "Families";
+
+/* Messages */
+"« %@ » n'est pas sur ce Mac (fichier en ligne seulement) : téléchargez-le d'abord." = "“%@” isn't on this Mac (online-only file): download it first.";
+"« %@ » ne déclare aucune police (texte vectorisé, ou fichier sans métadonnées XMP)." = "“%@” doesn't declare any fonts (outlined text, or a file without XMP metadata).";
+"« %@ » existe déjà." = "“%@” already exists.";
+"Impossible d'écrire %@ : %@" = "Couldn't write %@: %@";
+"%@ : la liste des fichiers ne répond pas (%@). Réessayez dans un moment." = "%@: the file list isn't responding (%@). Try again in a moment.";
+"%@ : un fichier n'a pas pu être téléchargé (%@)." = "%@: a file couldn't be downloaded (%@).";
+"%@ : écriture impossible dans %@ (%@)." = "%@: couldn't write to %@ (%@).";
+"%@ : les fichiers reçus ne se lisent pas comme des polices." = "%@: the downloaded files can't be read as fonts.";

@@ -71,14 +71,14 @@ struct Plateau: View {
                 HStack(spacing: Espace.s3) {
                     Button("Vider") { b.plateau = [] }.buttonStyle(StyleLien(couleur: t.discret)).fixedSize()
                     if locales.count == 2 {
-                        Button(b.estGarde(locales) ? "Accord gardé" : "Garder l'accord") { b.garderAccord(locales) }
+                        Button(b.estGarde(locales) ? L("Accord gardé") : L("Garder l'accord")) { b.garderAccord(locales) }
                             .buttonStyle(StyleLien(couleur: t.accent)).fixedSize()
                     }
                     Spacer(minLength: 0)
                     if !locales.isEmpty {
                         let toutes = locales.allSatisfy(b.estActive)
-                        Button(toutes ? (locales.count > 1 ? "Désactiver les \(locales.count)" : "Désactiver")
-                                      : (locales.count > 1 ? "Activer les \(locales.count)" : "Activer")) {
+                        Button(toutes ? (locales.count > 1 ? L("Désactiver les %d", locales.count) : L("Désactiver"))
+                                      : (locales.count > 1 ? L("Activer les %d", locales.count) : L("Activer"))) {
                             b.regler(locales, actives: !toutes)
                         }
                         .buttonStyle(StylePlein()).fixedSize()
@@ -109,7 +109,7 @@ struct Plateau: View {
                     if cat.ajouts.contains(l.id) { ProgressView().controlSize(.small) }
                     else { Button("Ajouter") { cat.ajouter(l, dans: b) }.buttonStyle(StyleLien(couleur: t.accent)).font(.secondaire.weight(.semibold)) }
                 } else if let f = c.famille {
-                    Button(active ? "Désactiver" : "Activer") { b.basculer(f) }
+                    Button(active ? L("Désactiver") : L("Activer")) { b.basculer(f) }
                         .buttonStyle(StyleLien(couleur: t.accent)).font(.secondaire.weight(.semibold))
                 }
                 Button { b.poser([c.id]) } label: { Image(systemName: "xmark").font(.system(size: 10, weight: .semibold)) }
@@ -174,7 +174,7 @@ struct FenetreMenu: View {
             Divider()
             VStack(alignment: .leading, spacing: Espace.s2) {
                 if let p = b.projetCourant {
-                    Button("Activer les polices de \(p.nom)") { b.activerProjet(p) }.buttonStyle(StyleLien(couleur: t.accent))
+                    Button(L("Activer les polices de %@", p.nom)) { b.activerProjet(p) }.buttonStyle(StyleLien(couleur: t.accent))
                 }
                 Toggle("Activation automatique", isOn: Binding(get: { b.autoActivation }, set: { b.autoActivation = $0 }))
                     .toggleStyle(.switch).controlSize(.small)

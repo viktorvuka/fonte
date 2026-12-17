@@ -5,6 +5,12 @@ import Foundation
 import Sparkle
 #endif
 
+/// Traduction : la clé est la phrase française, l'anglais vit dans en.lproj/Localizable.strings.
+func L(_ cle: String, _ args: CVarArg...) -> String {
+    let s = NSLocalizedString(cle, comment: "")
+    return args.isEmpty ? s : String(format: s, arguments: args)
+}
+
 final class MisesAJour {
     static let partagees = MisesAJour()
     let disponibles: Bool

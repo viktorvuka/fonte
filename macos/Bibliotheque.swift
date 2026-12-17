@@ -117,7 +117,7 @@ final class Bibliotheque: ObservableObject {
         p.canChooseDirectories = true
         p.canChooseFiles = false
         p.allowsMultipleSelection = true
-        p.prompt = "Ajouter"
+        p.prompt = L("Ajouter")
         guard p.runModal() == .OK else { return }
         for u in p.urls where !etat.dossiers.contains(u.path) { etat.dossiers.append(u.path) }
         enregistrer()
@@ -262,14 +262,14 @@ final class Bibliotheque: ObservableObject {
         let p = NSOpenPanel()
         p.allowedContentTypes = []
         p.allowsOtherFileTypes = true
-        p.prompt = "Activer ses polices"
+        p.prompt = L("Activer ses polices")
         guard p.runModal() == .OK, let u = p.url else { return }
         guard let noms = XMP.polices(u.path) else {
-            erreur = "« \(u.lastPathComponent) » n'est pas sur ce Mac (fichier en ligne seulement) : téléchargez-le d'abord."
+            erreur = L("« %@ » n'est pas sur ce Mac (fichier en ligne seulement) : téléchargez-le d'abord.", u.lastPathComponent)
             return
         }
         guard !noms.isEmpty else {
-            erreur = "« \(u.lastPathComponent) » ne déclare aucune police (texte vectorisé, ou fichier sans métadonnées XMP)."
+            erreur = L("« %@ » ne déclare aucune police (texte vectorisé, ou fichier sans métadonnées XMP).", u.lastPathComponent)
             return
         }
         let (a, i) = activerPour(noms, document: u.lastPathComponent)
@@ -291,7 +291,7 @@ final class Bibliotheque: ObservableObject {
     func ajouterRacineProjets() {
         let p = NSOpenPanel()
         p.canChooseDirectories = true; p.canChooseFiles = false; p.allowsMultipleSelection = true
-        p.prompt = "Ajouter"
+        p.prompt = L("Ajouter")
         guard p.runModal() == .OK else { return }
         for u in p.urls where !etat.racinesProjets.contains(u.path) { etat.racinesProjets.append(u.path) }
         enregistrer(); relireProjets()
@@ -404,7 +404,7 @@ final class Bibliotheque: ObservableObject {
     func creerCollection(_ nom: String) -> Bool {
         let n = nom.trimmingCharacters(in: .whitespaces)
         guard !n.isEmpty else { return false }
-        guard etat.collections[n] == nil else { erreur = "« \(n) » existe déjà."; return false }
+        guard etat.collections[n] == nil else { erreur = L("« %@ » existe déjà.", n); return false }
         etat.collections[n] = []
         enregistrer()
         rubrique = .collection(n)
@@ -437,7 +437,7 @@ final class Bibliotheque: ObservableObject {
             e.outputFormatting = [.prettyPrinted, .sortedKeys]
             try e.encode(etat).write(to: Lieux.etat, options: .atomic)
         } catch {
-            erreur = "Impossible d'écrire \(Lieux.etat.path) : \(error.localizedDescription)"
+            erreur = L("Impossible d'écrire %@ : %@", Lieux.etat.path, error.localizedDescription)
         }
     }
 }

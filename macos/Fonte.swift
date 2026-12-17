@@ -89,7 +89,7 @@ struct Principale: View {
             if !fs.isEmpty { b.regler(fs, actives: !fs.allSatisfy(b.estActive)) }
             b.focusListe += 1
         }
-        .navigationSubtitle(b.indexation ? "" : b.decouverte != nil ? "\(cat.libres.count) familles libres" : b.rubrique == .accords ? "\(b.accords.count) accords" : "\(b.visibles.count) familles")
+        .navigationSubtitle(b.indexation ? "" : b.decouverte != nil ? L("%d familles libres", cat.libres.count) : b.rubrique == .accords ? L("%d accords", b.accords.count) : L("%d familles", b.visibles.count))
         .toolbar {
             ToolbarItem(placement: .status) {
                 if b.indexation || cat.chargement { ProgressView().controlSize(.small) }
@@ -144,7 +144,7 @@ struct Inspecteur: View {
         VStack(spacing: 0) {
             Picker("", selection: $b.voletPlateau) {
                 Text("Fiche").tag(false)
-                Text(b.plateau.isEmpty ? "Plateau" : "Plateau \(b.plateau.count)").tag(true)
+                Text(b.plateau.isEmpty ? L("Plateau") : L("Plateau %d", b.plateau.count)).tag(true)
             }
             .pickerStyle(.segmented).labelsHidden().fixedSize()
             .padding(.top, Espace.s3).padding(.bottom, Espace.s2)
@@ -176,7 +176,7 @@ struct Inspecteur: View {
                     Label("\(fs.count) familles", systemImage: "square.on.square")
                 } actions: {
                     Button("Poser sur le plateau") { b.poser(fs.map { "f:" + $0.nom }) }.buttonStyle(StylePlein())
-                    Button(fs.allSatisfy(b.estActive) ? "Désactiver les \(fs.count)" : "Activer les \(fs.count)") {
+                    Button(fs.allSatisfy(b.estActive) ? L("Désactiver les %d", fs.count) : L("Activer les %d", fs.count)) {
                         b.regler(fs, actives: !fs.allSatisfy(b.estActive))
                     }
                     .buttonStyle(StyleLien(couleur: Theme.table.accent))
@@ -212,12 +212,12 @@ struct Barre: View {
         }
         List(selection: Binding(get: { b.rubrique }, set: { if let r = $0 { b.rubrique = r } })) {
             Section {
-                ligne("Toutes", "textformat", b.familles.count, .toutes)
-                vue("Actives", "checkmark.circle", b.etat.actives.count + b.auto.count, .actives)
-                vue("Étoiles", "star", b.etat.etoiles.count, .etoiles)
-                vue("Automatiques", "bolt", b.auto.count, .auto)
-                vue("Habituelles", "repeat", b.habituelles.count, .habituelles)
-                vue("Accords", "link", b.accords.count, .accords)
+                ligne(L("Toutes"), "textformat", b.familles.count, .toutes)
+                vue(L("Actives"), "checkmark.circle", b.etat.actives.count + b.auto.count, .actives)
+                vue(L("Étoiles"), "star", b.etat.etoiles.count, .etoiles)
+                vue(L("Automatiques"), "bolt", b.auto.count, .auto)
+                vue(L("Habituelles"), "repeat", b.habituelles.count, .habituelles)
+                vue(L("Accords"), "link", b.accords.count, .accords)
             }
             Section("Découvrir", isExpanded: $ouvertDecouvrir) {
                 ForEach(Decouverte.allCases) { d in ligne(d.nom, d.icone, nil, .decouvrir(d)) }
@@ -410,16 +410,16 @@ struct Liste: View {
 
     private var titreVue: String {
         switch b.rubrique {
-        case .toutes: "Toutes"
-        case .actives: "Actives"
-        case .etoiles: "Étoiles"
-        case .auto: "Automatiques"
-        case .habituelles: "Habituelles"
-        case .projet(let id): b.projets.first { $0.id == id }?.nom ?? "Projet"
+        case .toutes: L("Toutes")
+        case .actives: L("Actives")
+        case .etoiles: L("Étoiles")
+        case .auto: L("Automatiques")
+        case .habituelles: L("Habituelles")
+        case .projet(let id): b.projets.first { $0.id == id }?.nom ?? L("Projet")
         case .collection(let c): c
         case .classe(let k): k.nom
         case .decouvrir(let d): d.nom
-        case .accords: "Accords"
+        case .accords: L("Accords")
         }
     }
 
@@ -430,7 +430,7 @@ struct Liste: View {
             Divider()
             HStack {
                 if !manquantes.isEmpty {
-                    Text("Introuvables : " + manquantes.joined(separator: ", "))
+                    Text(L("Introuvables : %@", manquantes.joined(separator: ", ")))
                         .font(.secondaire).foregroundStyle(Color.signal).lineLimit(1).help(manquantes.joined(separator: "\n"))
                 }
                 Spacer()
@@ -519,7 +519,7 @@ struct Reperes: View {
             if b.estAuto(famille) { Image(systemName: "bolt.fill").help("Activée pour un document") }
             if let n = b.usage(famille) { Text("× \(n)").monospacedDigit() }
             if b.aEtoile(famille) { Image(systemName: "star.fill").foregroundStyle(etoile) }
-            if famille.styles.count > 1 { Text("\(famille.styles.count)").monospacedDigit().help("\(famille.styles.count) styles") }
+            if famille.styles.count > 1 { Text("\(famille.styles.count)").monospacedDigit().help(L("%d styles", famille.styles.count)) }
         }
         .font(.secondaire).foregroundStyle(couleur)
     }
@@ -537,7 +537,7 @@ struct PointEtat: View {
             if survol {
                 Toggle("", isOn: Binding(get: { active }, set: { _ in b.basculer(famille) }))
                     .toggleStyle(.switch).controlSize(.mini).labelsHidden()
-                    .help(active ? "Désactiver" : "Activer")
+                    .help(active ? L("Désactiver") : L("Activer"))
             } else if active {
                 Circle().fill(couleur).frame(width: 7, height: 7)
             }
@@ -673,7 +673,7 @@ struct MenuFamille: View {
 
     var body: some View {
         let ids = familles.map { "f:" + $0.nom }
-        Button(ids.allSatisfy(b.estPose) ? "Retirer du plateau" : "Poser sur le plateau") { b.poser(ids) }
+        Button(ids.allSatisfy(b.estPose) ? L("Retirer du plateau") : L("Poser sur le plateau")) { b.poser(ids) }
         Divider()
         if familles.count > 1 {
             Button("Activer les \(familles.count)") { b.regler(familles, actives: true) }
@@ -686,9 +686,9 @@ struct MenuFamille: View {
                 }
             }
         } else if let f = familles.first {
-            Button(b.estActive(f) ? "Désactiver" : "Activer") { b.basculer(f) }
+            Button(b.estActive(f) ? L("Désactiver") : L("Activer")) { b.basculer(f) }
             if b.estAuto(f) { Button("Garder active") { b.garder(f) } }
-            Button(b.aEtoile(f) ? "Retirer l'étoile" : "Étoile") { b.etoile(f) }
+            Button(b.aEtoile(f) ? L("Retirer l'étoile") : L("Étoile")) { b.etoile(f) }
             if !b.nomsCollections.isEmpty {
                 Menu("Collections") {
                     ForEach(b.nomsCollections, id: \.self) { c in
@@ -712,8 +712,8 @@ struct MenuFamille: View {
 
 // MARK: - Fiche d'une famille
 
-let phraseFiche = "Portez ce vieux whisky au juge blond qui fume"
-private let paragrapheFiche = "Une lettre ne se lit jamais seule. Elle prend sa voix au contact des autres, dans le rythme d'un mot, la couleur d'une ligne, le gris d'un paragraphe. Choisir une police, c'est fixer ce ton avant même que le texte ne parle. Les chiffres 0123456789, les capitales ÉCRITES et la ponctuation (« », ; : ! ?) comptent autant que le reste."
+let phraseFiche = L("Portez ce vieux whisky au juge blond qui fume")
+private let paragrapheFiche = L("Une lettre ne se lit jamais seule. Elle prend sa voix au contact des autres, dans le rythme d'un mot, la couleur d'une ligne, le gris d'un paragraphe. Choisir une police, c'est fixer ce ton avant même que le texte ne parle. Les chiffres 0123456789, les capitales ÉCRITES et la ponctuation (« », ; : ! ?) comptent autant que le reste.")
 
 /// Bouton plein de l'affiche : noir sur la couleur de la classe.
 struct StyleNoir: ButtonStyle {
@@ -799,7 +799,7 @@ struct Fiche: View {
                         Alphabet(style: style, classe: famille.classe)
                         let n = famille.styles.count > 1 ? 2 : 1
                         if famille.styles.count > 1 {
-                            Bloc(numero: 1, titre: "Styles", couleur: nil) {
+                            Bloc(numero: 1, titre: L("Styles"), couleur: nil) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     ForEach(famille.styles) { s in
                                         Button { styleChoisi = s.id } label: {
@@ -818,7 +818,7 @@ struct Fiche: View {
                                  couleur: nil)
                         let accords = b.accords(de: famille)
                         if !accords.isEmpty {
-                            Bloc(numero: n + 2, titre: "Tes accords") {
+                            Bloc(numero: n + 2, titre: L("Tes accords")) {
                                 VStack(alignment: .leading, spacing: 2) {
                                     ForEach(accords) { a in
                                         let autre = a.autre(famille)
@@ -827,7 +827,7 @@ struct Fiche: View {
                                                 Apercu(style: autre.representant, texte: autre.nom, taille: 24).foregroundStyle(t.encre)
                                                 Spacer(minLength: Espace.s3)
                                                 if a.garde { Image(systemName: "star.fill").foregroundStyle(t.accent) }
-                                                if a.documents > 0 { Text("\(a.documents) doc.").font(.secondaire).monospacedDigit().foregroundStyle(t.discret) }
+                                                if a.documents > 0 { Text(L("%d doc.", a.documents)).font(.secondaire).monospacedDigit().foregroundStyle(t.discret) }
                                             }
                                         }
                                         .buttonStyle(StyleLigne())
@@ -850,9 +850,9 @@ struct Fiche: View {
     }
 
     private var surtitre: [String] {
-        var s = [famille.classe.nom, "\(famille.styles.count) style\(famille.styles.count > 1 ? "s" : "")"]
-        if famille.styles.contains(where: \.variable) { s.append("Variable") }
-        if b.estActive(famille) { s.append(b.estAuto(famille) ? "Active pour un document" : "Active") }
+        var s = [famille.classe.nom, famille.styles.count > 1 ? L("%d styles", famille.styles.count) : L("1 style")]
+        if famille.styles.contains(where: \.variable) { s.append(L("Variable")) }
+        if b.estActive(famille) { s.append(b.estAuto(famille) ? L("Active pour un document") : L("Active")) }
         return s
     }
 
@@ -864,12 +864,12 @@ struct Fiche: View {
                     .foregroundStyle(b.aEtoile(famille) ? t.accent : t.discret)
                     .frame(width: 26, height: 26)
             }
-            .buttonStyle(StyleTouche(forme: .cercle)).help(b.aEtoile(famille) ? "Retirer l'étoile" : "Étoile")
+            .buttonStyle(StyleTouche(forme: .cercle)).help(b.aEtoile(famille) ? L("Retirer l'étoile") : L("Étoile"))
             Button { b.poser(["f:" + famille.nom]) } label: {
                 Image(systemName: b.estPose("f:" + famille.nom) ? "rectangle.stack.fill" : "rectangle.stack")
                     .foregroundStyle(b.estPose("f:" + famille.nom) ? t.accent : t.discret).frame(width: 26, height: 26)
             }
-            .buttonStyle(StyleTouche(forme: .cercle)).help(b.estPose("f:" + famille.nom) ? "Retirer du plateau" : "Poser sur le plateau")
+            .buttonStyle(StyleTouche(forme: .cercle)).help(b.estPose("f:" + famille.nom) ? L("Retirer du plateau") : L("Poser sur le plateau"))
             if !b.nomsCollections.isEmpty {
                 Menu {
                     ForEach(b.nomsCollections, id: \.self) { c in
@@ -879,7 +879,7 @@ struct Fiche: View {
                 .menuStyle(.borderlessButton).tint(t.accent).menuIndicator(.hidden).fixedSize().help("Collections")
             }
             if b.estAuto(famille) { Button("Garder active") { b.garder(famille) }.buttonStyle(StyleLien(couleur: t.accent)) }
-            principal(b.estActive(famille) ? "Désactiver" : "Activer") { b.basculer(famille) }
+            principal(b.estActive(famille) ? L("Désactiver") : L("Activer")) { b.basculer(famille) }
         }
     }
 
@@ -928,7 +928,7 @@ struct Specimen: View {
     var body: some View {
         let t = apparence.theme
         let texte = b.texteApercu.isEmpty ? phraseFiche : b.texteApercu
-        Bloc(numero: debut, titre: "Cascade", detail: detail, couleur: couleur) {
+        Bloc(numero: debut, titre: L("Cascade"), detail: detail, couleur: couleur) {
             VStack(alignment: .leading, spacing: Espace.s2) {
                 ForEach([12, 18, 24, 36, 48, 72, 96], id: \.self) { n in
                     HStack(alignment: .firstTextBaseline, spacing: Espace.s3) {
@@ -939,7 +939,7 @@ struct Specimen: View {
                 }
             }
         }
-        Bloc(numero: debut + 1, titre: "Paragraphe", detail: detail, couleur: couleur) {
+        Bloc(numero: debut + 1, titre: L("Paragraphe"), detail: detail, couleur: couleur) {
             ViewThatFits(in: .horizontal) {
                 HStack(alignment: .top, spacing: Espace.s6) { paragraphe(16, 520); paragraphe(11, 340) }
                 VStack(alignment: .leading, spacing: Espace.s4) { paragraphe(16, 520); paragraphe(11, 340) }
@@ -1056,27 +1056,27 @@ struct FicheLibre: View {
         let annee = libre.ajout.map { Calendar.current.component(.year, from: $0) }
         VStack(alignment: .leading, spacing: 0) {
             EnTete(style: style, nom: libre.nom, classe: libre.classe,
-                   surtitre: [libre.classe.nom, "\(libre.styles) style\(libre.styles > 1 ? "s" : "")", libre.licence, libre.origine]) {
+                   surtitre: [libre.classe.nom, libre.styles > 1 ? L("%d styles", libre.styles) : L("1 style"), libre.licence, libre.origine]) {
                 HStack(spacing: Espace.s2) {
                     Button { b.poser(["l:" + libre.id]) } label: {
                         Image(systemName: b.estPose("l:" + libre.id) ? "rectangle.stack.fill" : "rectangle.stack")
                             .foregroundStyle(b.estPose("l:" + libre.id) ? t.accent : t.discret).frame(width: 26, height: 26)
                     }
-                    .buttonStyle(StyleTouche(forme: .cercle)).help(b.estPose("l:" + libre.id) ? "Retirer du plateau" : "Poser sur le plateau")
+                    .buttonStyle(StyleTouche(forme: .cercle)).help(b.estPose("l:" + libre.id) ? L("Retirer du plateau") : L("Poser sur le plateau"))
                     if let p = libre.page {
                         Button("Page") { NSWorkspace.shared.open(p) }.buttonStyle(StyleLien(couleur: t.accent)).fixedSize()
                     }
                     if let f = locale {
-                        principal("Dans la bibliothèque") { b.rubrique = .toutes; b.choix = [f.nom] }
+                        principal(L("Dans la bibliothèque")) { b.rubrique = .toutes; b.choix = [f.nom] }
                     } else if cat.ajouts.contains(libre.id) {
                         ProgressView().controlSize(.small).padding(.horizontal, Espace.s4)
                     } else {
-                        principal("Ajouter") { cat.ajouter(libre, dans: b) }
+                        principal(L("Ajouter")) { cat.ajouter(libre, dans: b) }
                     }
                 }
             } bas: {
-                let qui = [libre.auteurs.isEmpty ? nil : "Dessin " + libre.auteurs.joined(separator: ", "),
-                           annee.map { "publiée en \($0)" }].compactMap { $0 }
+                let qui = [libre.auteurs.isEmpty ? nil : L("Dessin %@", libre.auteurs.joined(separator: ", ")),
+                           annee.map { L("publiée en %@", "\($0)") }].compactMap { $0 }
                 if !qui.isEmpty {
                     Text(qui.joined(separator: ", ")).font(.secondaire).foregroundStyle(t.discret)
                 }
@@ -1132,10 +1132,10 @@ struct DansLeCatalogue: View {
         let proches = cat.proches(classe: classe, epaisseur: mesure?.0, chasse: mesure?.1, sauf: nom)
         let accords = [.symboles, .ecritures, .inconnue].contains(classe) ? [] : cat.accords(classe: classe, epaisseur: mesure?.0, chasse: mesure?.1)
         if !proches.isEmpty || !accords.isEmpty {
-            Bloc(numero: numero, titre: "Dans le catalogue libre", couleur: couleur) {
+            Bloc(numero: numero, titre: L("Dans le catalogue libre"), couleur: couleur) {
                 VStack(alignment: .leading, spacing: Espace.s4) {
-                    if !proches.isEmpty { rangee("Proches", proches) }
-                    if !accords.isEmpty { rangee("Pour l'accompagner", accords) }
+                    if !proches.isEmpty { rangee(L("Proches"), proches) }
+                    if !accords.isEmpty { rangee(L("Pour l'accompagner"), accords) }
                 }
             }
         }
@@ -1270,15 +1270,15 @@ struct ListeAccords: View {
                 Spacer(minLength: 0)
                 if a.garde { Image(systemName: "star.fill").font(.secondaire).foregroundStyle(t.accent).help("Accord gardé") }
                 if a.documents > 0 {
-                    Text("\(a.documents) doc.").font(.secondaire).monospacedDigit().foregroundStyle(t.discret)
-                        .help("Employées ensemble dans \(a.documents) documents")
+                    Text(L("%d doc.", a.documents)).font(.secondaire).monospacedDigit().foregroundStyle(t.discret)
+                        .help(L("Employées ensemble dans %d documents", a.documents))
                 }
             }
             .padding(.vertical, 4)
             .tag(a.id)
             .listRowSeparatorTint(t.filet)
             .contextMenu {
-                Button(a.garde ? "Ne plus garder l'accord" : "Garder l'accord") { b.garderAccord([a.a, a.b]) }
+                Button(a.garde ? L("Ne plus garder l'accord") : L("Garder l'accord")) { b.garderAccord([a.a, a.b]) }
                 Button("Activer les deux") { b.regler([a.a, a.b], actives: true) }
             }
         }

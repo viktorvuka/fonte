@@ -24,15 +24,15 @@ enum Classe: String, Codable, CaseIterable, Identifiable {
     var id: String { rawValue }
     var nom: String {
         switch self {
-        case .serif: "Serif"
-        case .mecane: "Mécane"
-        case .sans: "Sans serif"
-        case .script: "Script"
-        case .mono: "Mono"
-        case .decorative: "Décorative"
-        case .symboles: "Symboles"
-        case .ecritures: "Autres écritures"
-        case .inconnue: "Non classée"
+        case .serif: L("Serif")
+        case .mecane: L("Mécane")
+        case .sans: L("Sans serif")
+        case .script: L("Script")
+        case .mono: L("Mono")
+        case .decorative: L("Décorative")
+        case .symboles: L("Symboles")
+        case .ecritures: L("Autres écritures")
+        case .inconnue: L("Non classée")
         }
     }
 }

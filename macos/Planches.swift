@@ -48,12 +48,12 @@ struct PlancheGlyphes: View {
                     ForEach(famille.styles.indices, id: \.self) { i in Text(famille.styles[i].nom).tag(i) }
                 }
                 .labelsHidden().fixedSize()
-                Text("\(caracteres.count) caractères").font(.legende).foregroundStyle(Color.texteDiscret)
+                Text(L("%d caractères", caracteres.count)).font(.legende).foregroundStyle(Color.texteDiscret)
                 Spacer()
                 if let u = choisi {
                     VStack(alignment: .trailing, spacing: 0) {
                         Text(String(format: "U+%04X", u.value)).font(.corpsFort).monospacedDigit()
-                        Text(copie ? "Copié" : Caracteres.nom(u)).font(.legende).foregroundStyle(Color.texteDiscret).lineLimit(1)
+                        Text(copie ? L("Copié") : Caracteres.nom(u)).font(.legende).foregroundStyle(Color.texteDiscret).lineLimit(1)
                     }
                     if let p = Apercus.partage.police(style, taille: 64) {
                         Text(String(Character(u))).font(Font(p)).frame(minWidth: 72, minHeight: 72)
@@ -107,7 +107,7 @@ struct Comparaison: View {
         let texte = b.texteApercu.isEmpty ? (superposer ? "Rag" : "Hamburgefonstiv") : b.texteApercu
         VStack(alignment: .leading, spacing: 0) {
             HStack(spacing: Espace.s3) {
-                Text("\(familles.count) familles").font(.titre).lineLimit(1).layoutPriority(-1)
+                Text(L("%d familles", familles.count)).font(.titre).lineLimit(1).layoutPriority(-1)
                 Spacer()
                 Picker("", selection: $superposer) {
                     Text("Lignes").tag(false)
@@ -115,10 +115,10 @@ struct Comparaison: View {
                 }
                 .pickerStyle(.segmented).labelsHidden().fixedSize()
                 if familles.count == 2 {
-                    Button(b.estGarde(familles) ? "Accord gardé" : "Garder l'accord") { b.garderAccord(familles) }
+                    Button(b.estGarde(familles) ? L("Accord gardé") : L("Garder l'accord")) { b.garderAccord(familles) }
                         .buttonStyle(StyleLien(couleur: apparence.theme.accent)).fixedSize()
                 }
-                Button(familles.allSatisfy(b.estActive) ? "Tout désactiver" : "Tout activer") {
+                Button(familles.allSatisfy(b.estActive) ? L("Tout désactiver") : L("Tout activer")) {
                     b.regler(familles, actives: !familles.allSatisfy(b.estActive))
                 }
                 .buttonStyle(StylePlein()).fixedSize()
