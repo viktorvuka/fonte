@@ -1,0 +1,2834 @@
+[
+ {
+  "nom": "Absans",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/absans",
+  "commit": "e1ba5d9a2359934df024b4ebef4c1be76e0db263",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/absans/e1ba5d9a2359934df024b4ebef4c1be76e0db263/fonts/Absans-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Apfel Grotezk",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/apfel-grotezk",
+  "commit": "8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea",
+  "fichiers": [
+   {
+    "style": "Brukt",
+    "url": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Brukt.otf"
+   },
+   {
+    "style": "Fett",
+    "url": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Fett.otf"
+   },
+   {
+    "style": "Mittel",
+    "url": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Mittel.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Regular.otf"
+   },
+   {
+    "style": "Satt",
+    "url": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Satt.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Archivo Black",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/ArchivoBlack",
+  "commit": "30a0eb7112a7b84e45f922c70bf53644dbfb0c74",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoBlack/30a0eb7112a7b84e45f922c70bf53644dbfb0c74/fonts/_old%20files/ArchivoBlack-Regular.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoBlack/30a0eb7112a7b84e45f922c70bf53644dbfb0c74/fonts/otf/ArchivoBlack-Italic.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Archivo Narrow",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/ArchivoNarrow",
+  "commit": "9793ec77b6682a26bc7a6ed523ca65cc3cb90aec",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-BoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-Italic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/otf/ArchivoNarrow-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/variable/ArchivoNarrow-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/ArchivoNarrow/9793ec77b6682a26bc7a6ed523ca65cc3cb90aec/fonts/variable/ArchivoNarrow%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Asap",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Asap-Symbol",
+  "commit": "1111826a792ef6ebf1548c195939f9ec691c08dc",
+  "fichiers": [
+   {
+    "style": "Symbol",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Asap-Symbol.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Asap Condensed",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/AsapCondensed",
+  "commit": "d6bcc2463dca2ec4bb76b372388e9a16594c2083",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/gx%20for%20test%20purpose/AsapCondensedItalic_GX.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/gx%20for%20test%20purpose/AsapCondensedRoman_GX.ttf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-BoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-Italic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/AsapCondensed/d6bcc2463dca2ec4bb76b372388e9a16594c2083/fonts/otf/AsapCondensed-SemiBoldItalic.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Asap Sharp",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Asap_Sharp",
+  "commit": "41d013ad7c374fd7fc3f5fc99571b582020d509b",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap_Sharp/41d013ad7c374fd7fc3f5fc99571b582020d509b/fonts/VARIABLE/AsapSharp-Italic%5Bwdth%2Cwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap_Sharp/41d013ad7c374fd7fc3f5fc99571b582020d509b/fonts/VARIABLE/AsapSharp%5Bwdth%2Cwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Asap Symbol",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Asap-Symbol",
+  "commit": "1111826a792ef6ebf1548c195939f9ec691c08dc",
+  "fichiers": [
+   {
+    "style": "Arrows",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/Arrows/AsapSymbol-Arrows.otf"
+   },
+   {
+    "style": "Elevators",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/Elevators/AsapSymbol-Elevators.otf"
+   },
+   {
+    "style": "Objects",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/Objects/AsapSymbol-Objects.otf"
+   },
+   {
+    "style": "People",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/People/AsapSymbol-People.otf"
+   },
+   {
+    "style": "Signal",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/Signal/AsapSymbol-Signal.otf"
+   },
+   {
+    "style": "Transport",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Fonts-by-SS/Transport/AsapSymbol-Transport.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Aujournuit",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/aujournuit",
+  "commit": "8b8aed12b67454ea6ae37009ad719bf33617b80d",
+  "fichiers": [
+   {
+    "style": "Airy",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-Airy.otf"
+   },
+   {
+    "style": "Condensed",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-Condensed.otf"
+   },
+   {
+    "style": "Densed",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-Densed.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-Regular.otf"
+   },
+   {
+    "style": "Condensed",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-VariableVF.ttf"
+   },
+   {
+    "style": "Wide",
+    "url": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-Wide.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Bahiana",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Bahiana",
+  "commit": "8d9348204f22e5175c122488d59bf1e58be8c3bc",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Bahiana/8d9348204f22e5175c122488d59bf1e58be8c3bc/BahianaGF/Fonts/Bahiana-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Bahianita",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Bahiana",
+  "commit": "8d9348204f22e5175c122488d59bf1e58be8c3bc",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Bahiana/8d9348204f22e5175c122488d59bf1e58be8c3bc/Bahianita/fonts/otf/Bahianita-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ballet",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Ballet",
+  "commit": "bd239d606894c2139ad997b60d2141bee7856817",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Ballet/bd239d606894c2139ad997b60d2141bee7856817/fonts/variable/Ballet%5Bopsz%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Ballet 16pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Ballet",
+  "commit": "bd239d606894c2139ad997b60d2141bee7856817",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Ballet/bd239d606894c2139ad997b60d2141bee7856817/fonts/otf/Ballet16pt-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ballet 72pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Ballet",
+  "commit": "bd239d606894c2139ad997b60d2141bee7856817",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Ballet/bd239d606894c2139ad997b60d2141bee7856817/fonts/otf/Ballet72pt-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Barriecito",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Barrio",
+  "commit": "8bf59043662d122c9fef91e651b65f561476ff9a",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Barrio/8bf59043662d122c9fef91e651b65f561476ff9a/Barriecito/fonts/otf/Barriecito-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Barrio",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Barrio",
+  "commit": "8bf59043662d122c9fef91e651b65f561476ff9a",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Barrio/8bf59043662d122c9fef91e651b65f561476ff9a/BarrioGF/Fonts/Barrio-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Blackout",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/blackout",
+  "commit": "4864cfc1749590e9f78549c6e57116fe98480c0f",
+  "fichiers": [
+   {
+    "style": "Two AM",
+    "url": "https://raw.githubusercontent.com/theleagueof/blackout/4864cfc1749590e9f78549c6e57116fe98480c0f/Blackout%20Two%20AM.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Blackout 2AM",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/blackout",
+  "commit": "4864cfc1749590e9f78549c6e57116fe98480c0f",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/blackout/4864cfc1749590e9f78549c6e57116fe98480c0f/Blackout%202%20AM.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Blackout Midnight",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/blackout",
+  "commit": "4864cfc1749590e9f78549c6e57116fe98480c0f",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/blackout/4864cfc1749590e9f78549c6e57116fe98480c0f/Blackout%20Midnight.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Blackout Sunrise",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/blackout",
+  "commit": "4864cfc1749590e9f78549c6e57116fe98480c0f",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/blackout/4864cfc1749590e9f78549c6e57116fe98480c0f/Blackout%20Sunrise.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Boeticher",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Boeticher",
+  "commit": "57388369a5a1e2554a93dff872d2c50a62f36bc5",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/Boeticher/57388369a5a1e2554a93dff872d2c50a62f36bc5/fonts/Boeticher_Desktop_OTF/Boeticher-Roman.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/Boeticher/57388369a5a1e2554a93dff872d2c50a62f36bc5/fonts/Boeticher_Web/boeticher-romanwebfont.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Borges",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/borges",
+  "commit": "f0c85182388603998ab55f84f9bc8cd8e8719383",
+  "fichiers": [
+   {
+    "style": "Square Pixel Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/borges/f0c85182388603998ab55f84f9bc8cd8e8719383/fonts/Borges-SquarePixelRegular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Chivo",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Chivo",
+  "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/otf/Chivo-ThinItalic.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/variable/Chivo-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo/variable/Chivo%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/fonts/gx/Chivo%20Italic.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/fonts/gx/Chivo.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Chivo Italic Variable",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Chivo",
+  "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+  "fichiers": [
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/sept22/Chivo/fonts/otf/Chivo-Italic-Variable.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Chivo Mono",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Chivo",
+  "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/otf/ChivoMono-ThinItalic.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/variable/ChivoMono-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/fonts/Chivo%20Mono/variable/ChivoMono%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Chivo Variable",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Chivo",
+  "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+  "fichiers": [
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/sept22/Chivo/fonts/otf/Chivo-Variable.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Chivo-Mono",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Chivo",
+  "commit": "384c6d3ad00f76be6f76f998a310335e3eb460a2",
+  "fichiers": [
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/sept22/Chivo-Mono/variable/Chivo-Mono-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Chivo/384c6d3ad00f76be6f76f998a310335e3eb460a2/old%20files/sept22/Chivo-Mono/variable/Chivo-Mono%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "ChunkFive",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/chunk",
+  "commit": "12a243f3fb7c7a68844901023f7d95d6eaf14104",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/chunk/12a243f3fb7c7a68844901023f7d95d6eaf14104/ChunkFive-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "ChunkFive Print",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/chunk",
+  "commit": "12a243f3fb7c7a68844901023f7d95d6eaf14104",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/chunk/12a243f3fb7c7a68844901023f7d95d6eaf14104/Chunk%20Five%20Print.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Coconat",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/coconat",
+  "commit": "75f0bf21470de362ebee2f173e99505b7a7e977b",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Bold.otf"
+   },
+   {
+    "style": "Demi",
+    "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Demi.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/coconat/75f0bf21470de362ebee2f173e99505b7a7e977b/fonts/Coconat-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Commune",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Commune-Nuit-Debout",
+  "commit": "260989f3fef5ff3189603b17280dc40ba8e1c097",
+  "fichiers": [
+   {
+    "style": "Nuit Debout Pochoir",
+    "url": "https://raw.githubusercontent.com/velvetyne/Commune-Nuit-Debout/260989f3fef5ff3189603b17280dc40ba8e1c097/fonts/Commune%20NuitDebout-Pochoir.otf"
+   },
+   {
+    "style": "Nuit Debout",
+    "url": "https://raw.githubusercontent.com/velvetyne/Commune-Nuit-Debout/260989f3fef5ff3189603b17280dc40ba8e1c097/fonts/Commune%20NuitDebout.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Courrrier",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/courrrier",
+  "commit": "05bd07f8852c53d6258a4b8024f31209638be9a3",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/velvetyne/courrrier/05bd07f8852c53d6258a4b8024f31209638be9a3/fonts/Courrrier.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Daubenton",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Daubenton",
+  "commit": "71206c4d747b9d37db7b942deff8ed5e54b2f617",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/Daubenton/71206c4d747b9d37db7b942deff8ed5e54b2f617/fonts/Daubenton.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Fanwood",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/fanwood",
+  "commit": "cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/fanwood/cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432/Fanwood%20Italic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/fanwood/cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432/Fanwood.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Fanwood Text",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/fanwood",
+  "commit": "cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/fanwood/cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432/Fanwood%20Text%20Italic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/fanwood/cbaaed9704e7d37d3dcdbdf0b472e9efd0e39432/Fanwood%20Text.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Faustina",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Faustina",
+  "commit": "eaed5823e55b6256571a2bb379b5203083cab452",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/otf/Faustina-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/variable/Faustina-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Faustina/eaed5823e55b6256571a2bb379b5203083cab452/fonts/variable/Faustina%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Format 1452",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Format_1452",
+  "commit": "2ec54c3e070225266956ed1406e5e089d3c49fe8",
+  "fichiers": [
+   {
+    "style": "",
+    "url": "https://raw.githubusercontent.com/velvetyne/Format_1452/2ec54c3e070225266956ed1406e5e089d3c49fe8/fonts/format_1452_web/format_1452-webfont.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Format_1452",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Format_1452",
+  "commit": "2ec54c3e070225266956ed1406e5e089d3c49fe8",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/velvetyne/Format_1452/2ec54c3e070225266956ed1406e5e089d3c49fe8/fonts/format_1452_Desktop_OTF/Format_1452.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Goudy Bookletter 1911",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/goudy-bookletter-1911",
+  "commit": "85ff5b834b4f63feb36fd2053949c19660580e48",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/goudy-bookletter-1911/85ff5b834b4f63feb36fd2053949c19660580e48/GoudyBookletter1911.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Grenze",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Grenze",
+  "commit": "2af38b2f951f5d2d601825c896c2be9b8b282092",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/otf/Grenze-ThinItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/variable/Grenze-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze/2af38b2f951f5d2d601825c896c2be9b8b282092/fonts/variable/Grenze%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Grenze Gotisch",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Grenze-Gotisch",
+  "commit": "7b5eac166bc3b2a519f98b5c124cb7a11670cc7b",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/otf/GrenzeGotisch-Thin.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Grenze-Gotisch/7b5eac166bc3b2a519f98b5c124cb7a11670cc7b/fonts/variable/GrenzeGotisch%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Halibut",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/halibut",
+  "commit": "afa8478dd72214dc3ec3b7ccebebe3052f167ef7",
+  "fichiers": [
+   {
+    "style": "Condensed Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-CondensedRegular.otf"
+   },
+   {
+    "style": "Condensed Thin",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-CondensedThin.otf"
+   },
+   {
+    "style": "Expanded Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-ExpandedRegular.otf"
+   },
+   {
+    "style": "Expanded Thin",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-ExpandedThin.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-Regular.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/Halibut-Thin.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/halibut/afa8478dd72214dc3ec3b7ccebebe3052f167ef7/fonts/HalibutVF.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Hangul",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Hangul",
+  "commit": "3f04defa470d19c76d82816aaf4ab18ce4c9f23a",
+  "fichiers": [
+   {
+    "style": "",
+    "url": "https://raw.githubusercontent.com/velvetyne/Hangul/3f04defa470d19c76d82816aaf4ab18ce4c9f23a/fonts/hangul_web/vtf_hngl-webfont.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Jaldi",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Jaldi",
+  "commit": "13315457c7dd2cadd03642a2edd9d9552d0c227f",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Jaldi/13315457c7dd2cadd03642a2edd9d9552d0c227f/fonts/otf/Jaldi-Bold.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Jaldi/13315457c7dd2cadd03642a2edd9d9552d0c227f/fonts/otf/Jaldi-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Junction",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/junction",
+  "commit": "fb73260e86dd301b383cf6cc9ca8e726ef806535",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-bold.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-light.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/junction/fb73260e86dd301b383cf6cc9ca8e726ef806535/Junction-regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Knewave",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/knewave",
+  "commit": "f335d5ff1f12e4acf97d4208e1c37b4d386e57fb",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/knewave/f335d5ff1f12e4acf97d4208e1c37b4d386e57fb/knewave.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Knewave Outline",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/knewave",
+  "commit": "f335d5ff1f12e4acf97d4208e1c37b4d386e57fb",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/knewave/f335d5ff1f12e4acf97d4208e1c37b4d386e57fb/knewave-outline.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Labrada",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Labrada",
+  "commit": "b15424f8840bda81f5dfa88f97bb634598faeadc",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/otf/Labrada-ThinItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/variable/Labrada-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Labrada/b15424f8840bda81f5dfa88f97bb634598faeadc/fonts/variable/Labrada%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "League Script Thin",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/league-script-number-one",
+  "commit": "225add0b37cf8268759ba4572e02630d9fb54ecf",
+  "fichiers": [
+   {
+    "style": "League Script",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-script-number-one/225add0b37cf8268759ba4572e02630d9fb54ecf/LeagueScriptNumberOne.otf"
+   }
+  ]
+ },
+ {
+  "nom": "League Spartan",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/league-spartan",
+  "commit": "27341b9bf93a2c7faa140538a64ce342486c5fb5",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/otf/LeagueSpartan-Thin.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/theleagueof/league-spartan/27341b9bf93a2c7faa140538a64ce342486c5fb5/fonts/variable/LeagueSpartan%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Linden Hill",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/linden-hill",
+  "commit": "a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/linden-hill/a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee/Linden%20Hill%20Italic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/linden-hill/a3f7ae6c4cac1b7e5ce5269e1fcc6a2fbb9e31ee/Linden%20Hill.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Lment-v02",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Lment_",
+  "commit": "5c461b495699ad3d1324ad3d1f307338a24e27f5",
+  "fichiers": [
+   {
+    "style": "v02",
+    "url": "https://raw.githubusercontent.com/velvetyne/Lment_/5c461b495699ad3d1324ad3d1f307338a24e27f5/fonts/Lment-v02.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Manuale",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Manuale",
+  "commit": "bc8e304f5e9770d3f98b4ec8ff19873b51dfa294",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-Semibold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/otf/Manuale-SemiboldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/variable/Manuale-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Manuale/bc8e304f5e9770d3f98b4ec8ff19873b51dfa294/fonts/variable/Manuale%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Mattone",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/mattone",
+  "commit": "b1dc55dc6a432708ab00329d452d8f6907c6e570",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Bold.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/mattone/b1dc55dc6a432708ab00329d452d8f6907c6e570/fonts/Mattone-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Mazius Display",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/mazius-display",
+  "commit": "5798d69b14f0b7c1691f031f2ecb98ebdb709b54",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/mazius-display/5798d69b14f0b7c1691f031f2ecb98ebdb709b54/fonts/MaziusDisplay-Bold.otf"
+   },
+   {
+    "style": "Extra Italic Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/mazius-display/5798d69b14f0b7c1691f031f2ecb98ebdb709b54/fonts/MaziusDisplay-ExtraItalicBold.otf"
+   },
+   {
+    "style": "Extra italic",
+    "url": "https://raw.githubusercontent.com/collletttivo/mazius-display/5798d69b14f0b7c1691f031f2ecb98ebdb709b54/fonts/MaziusDisplay-Extraitalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/mazius-display/5798d69b14f0b7c1691f031f2ecb98ebdb709b54/fonts/MaziusDisplay-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Messapia",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/messapia",
+  "commit": "c7fbc664055d3f16f5d7431271f738ab5cdc6373",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/messapia/c7fbc664055d3f16f5d7431271f738ab5cdc6373/fonts/Messapia-Bold.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/messapia/c7fbc664055d3f16f5d7431271f738ab5cdc6373/fonts/Messapia-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Mourier",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Mourier",
+  "commit": "344849db8495978f01d28cc9230f82a1628da7fe",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/fonts/Mourier.otf"
+   }
+  ]
+ },
+ {
+  "nom": "MuseoModerno",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/MuseoModerno",
+  "commit": "037e64e09440633e52e66fef19f7625b95996bcb",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/otf/MuseoModerno-ThinItalic.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/variable/MuseoModerno-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/MuseoModerno/037e64e09440633e52e66fef19f7625b95996bcb/fonts/variable/MuseoModerno%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Necto Mono",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/necto-mono",
+  "commit": "db9edb73bace38d64f36f29e698d9c7547045ce6",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/necto-mono/db9edb73bace38d64f36f29e698d9c7547045ce6/fonts/NectoMono-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "OFL Sorts Mill Goudy",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/sorts-mill-goudy",
+  "commit": "06072890c7b05f274215a24f17449655ccb2c8af",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/sorts-mill-goudy/06072890c7b05f274215a24f17449655ccb2c8af/OFLGoudyStM-Italic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/sorts-mill-goudy/06072890c7b05f274215a24f17449655ccb2c8af/OFLGoudyStM.otf"
+   }
+  ]
+ },
+ {
+  "nom": "OFL Sorts Mill Goudy TT",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/sorts-mill-goudy",
+  "commit": "06072890c7b05f274215a24f17449655ccb2c8af",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/sorts-mill-goudy/06072890c7b05f274215a24f17449655ccb2c8af/OFLGoudyStMTT-Italic.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/sorts-mill-goudy/06072890c7b05f274215a24f17449655ccb2c8af/OFLGoudyStMTT.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Orbitron",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/orbitron",
+  "commit": "13e6a5222aa6818d81c9acd27edd701a2d744152",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/theleagueof/orbitron/13e6a5222aa6818d81c9acd27edd701a2d744152/Orbitron%20Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/theleagueof/orbitron/13e6a5222aa6818d81c9acd27edd701a2d744152/Orbitron%20Bold.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/theleagueof/orbitron/13e6a5222aa6818d81c9acd27edd701a2d744152/Orbitron%20Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/theleagueof/orbitron/13e6a5222aa6818d81c9acd27edd701a2d744152/Orbitron%20Medium.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ortica Angular",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/ortica",
+  "commit": "27bf44d3ea5057b7abcd09a8922d43d0b37a4f06",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/ortica/27bf44d3ea5057b7abcd09a8922d43d0b37a4f06/fonts/OrticaAngular-Bold.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ortica Linear",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/ortica",
+  "commit": "27bf44d3ea5057b7abcd09a8922d43d0b37a4f06",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/ortica/27bf44d3ea5057b7abcd09a8922d43d0b37a4f06/fonts/OrticaLinear-Bold.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/collletttivo/ortica/27bf44d3ea5057b7abcd09a8922d43d0b37a4f06/fonts/OrticaLinear-Light.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/ortica/27bf44d3ea5057b7abcd09a8922d43d0b37a4f06/fonts/OrticaLinear-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ostrich Sans",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/ostrich-sans",
+  "commit": "a949d40d0576d12ba26e2a45e19c91fd0228c964",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSans-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSans-Bold.otf"
+   },
+   {
+    "style": "Heavy",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSans-Heavy.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSans-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSans-Medium.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ostrich Sans Dashed",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/ostrich-sans",
+  "commit": "a949d40d0576d12ba26e2a45e19c91fd0228c964",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSansDashed-Medium.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ostrich Sans Inline",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/ostrich-sans",
+  "commit": "a949d40d0576d12ba26e2a45e19c91fd0228c964",
+  "fichiers": [
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSansInline-Italic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSansInline-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ostrich Sans Rounded",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/ostrich-sans",
+  "commit": "a949d40d0576d12ba26e2a45e19c91fd0228c964",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/theleagueof/ostrich-sans/a949d40d0576d12ba26e2a45e19c91fd0228c964/OstrichSansRounded-Medium.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Pragati Narrow",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/PragatiNarrow",
+  "commit": "829be323c427aab3669e2eb55e253573aeefb1e3",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/PragatiNarrow/829be323c427aab3669e2eb55e253573aeefb1e3/Fonts/PragatiNarrow-Bold.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/PragatiNarrow/829be323c427aab3669e2eb55e253573aeefb1e3/Fonts/PragatiNarrow-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Prociono",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/prociono",
+  "commit": "f9d9680de6d6f0c13939f23c9dd14cd7853cf844",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/prociono/f9d9680de6d6f0c13939f23c9dd14cd7853cf844/Prociono.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Resistance",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/resistance-generale",
+  "commit": "b45a061aa8e7f1fdd783fc3170438bf7238ca656",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/resistance-generale/b45a061aa8e7f1fdd783fc3170438bf7238ca656/fonts/Resistance%20g%C3%A9n%C3%A9rale.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ribes",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/ribes",
+  "commit": "e5f58f6ef719ff69b599a3155c66f4cecaed0a0f",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Black.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Light.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Ronzino",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/ronzino",
+  "commit": "24df8cdde479fef13948de629c3b10849e1dffb5",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-Bold.otf"
+   },
+   {
+    "style": "Bold Oblique",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-BoldOblique.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-Medium.otf"
+   },
+   {
+    "style": "Medium Oblique",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-MediumOblique.otf"
+   },
+   {
+    "style": "Oblique",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-Oblique.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/ronzino/24df8cdde479fef13948de629c3b10849e1dffb5/fonts/Ronzino-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Rosario",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Rosario",
+  "commit": "d8bf83600979c82357d8023243d3d01a386fc7fe",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-BoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/otf/Rosario-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/variable/Rosario-Italic%5Bwght%5D.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Rosario/d8bf83600979c82357d8023243d3d01a386fc7fe/fonts/variable/Rosario%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Runic Sans Inline",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/runic",
+  "commit": "51ed441fb970b7e536fd3675163b7b43bde96d99",
+  "fichiers": [
+   {
+    "style": "Inline",
+    "url": "https://raw.githubusercontent.com/velvetyne/runic/51ed441fb970b7e536fd3675163b7b43bde96d99/fonts/Runic_Sans_Inline.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Runic Sans Plain",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/runic",
+  "commit": "51ed441fb970b7e536fd3675163b7b43bde96d99",
+  "fichiers": [
+   {
+    "style": "Plain",
+    "url": "https://raw.githubusercontent.com/velvetyne/runic/51ed441fb970b7e536fd3675163b7b43bde96d99/fonts/Runic_Sans_Plain.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Saintjean",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/saintjean",
+  "commit": "a5c7a35d478db8da7ecec2085fb47879383708d5",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/saintjean/a5c7a35d478db8da7ecec2085fb47879383708d5/fonts/saintjean_Desktop_OTF/Saintjean-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Saira",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Saira_Parametric",
+  "commit": "bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8",
+  "fichiers": [
+   {
+    "style": "REGULAR",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/fonts/Saira-PARAMETRIC.ttf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/old_files/2026.03.25/fonts/SairaVF.ttf"
+   },
+   {
+    "style": "REGULAR",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/old_files/2026.04.27/fonts/Saira-PARAMETRIC-APRIL.ttf"
+   },
+   {
+    "style": "REGULAR",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/old_files/2026.05.13/fonts/Saira-PARAMETRIC-APRIL%20copy.ttf"
+   },
+   {
+    "style": "REGULAR",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/old_files/2026.0527/fonts/Saira-PARAMETRIC-MAY.ttf"
+   },
+   {
+    "style": "REGULAR",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Parametric/bdd3a30d784da5d392b5e5f62a69f9bbaf3041c8/source-OMNIBUS_DS%20%2B%20UFO%20%2B%20TTF/Saira.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Saira Stencil",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Saira_Stencil",
+  "commit": "ac9f6d6dc5365b099c52091d1aa1669d39a00680",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/otf/SairaStencil-ThinItalic.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/variable/SairaStencil-Italic%5Bwdth%2Cwght%5D.ttf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Saira_Stencil/ac9f6d6dc5365b099c52091d1aa1669d39a00680/fonts/variable/SairaStencil%5Bwdth%2Cwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Sansita",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Sansita",
+  "commit": "168abd68a378c93d6febb46b453efd67e9ed86f2",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita/168abd68a378c93d6febb46b453efd67e9ed86f2/fonts/otf/Sansita-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Sansita Swashed",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Sansita-Swashed",
+  "commit": "4b18bac65511ce185c1dc687472a8c77bdc6cc4d",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-ExtraBold.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/otf/SansitaSwashed-SemiBold.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Sansita-Swashed/4b18bac65511ce185c1dc687472a8c77bdc6cc4d/fonts/vf/SansitaSwashed%5Bwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Sinistre",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/sinistre",
+  "commit": "fbf85f1130670ff2e1b944a17ec13872996b4305",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/collletttivo/sinistre/fbf85f1130670ff2e1b944a17ec13872996b4305/fonts/Sinistre-Bold.otf"
+   },
+   {
+    "style": "Dark",
+    "url": "https://raw.githubusercontent.com/collletttivo/sinistre/fbf85f1130670ff2e1b944a17ec13872996b4305/fonts/Sinistre-Dark.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/sinistre/fbf85f1130670ff2e1b944a17ec13872996b4305/fonts/Sinistre-Regular.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/collletttivo/sinistre/fbf85f1130670ff2e1b944a17ec13872996b4305/fonts/SinistreVF.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Sneaky",
+  "fonderie": "Collletttivo",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/collletttivo/sneaky-times",
+  "commit": "7094a621508090d479ccb95ce6a6b8827b3f9d4e",
+  "fichiers": [
+   {
+    "style": "Times",
+    "url": "https://raw.githubusercontent.com/collletttivo/sneaky-times/7094a621508090d479ccb95ce6a6b8827b3f9d4e/fonts/Sneaky-Times.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Sniglet",
+  "fonderie": "The League of Moveable Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/theleagueof/sniglet",
+  "commit": "5c6b0860bdd0d8c4f16222e4de3918c384db17c4",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/theleagueof/sniglet/5c6b0860bdd0d8c4f16222e4de3918c384db17c4/Sniglet%20Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Sporting Grotesque",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Sporting-Grotesque",
+  "commit": "cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/velvetyne/Sporting-Grotesque/cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c/fonts/SportingGrotesque-Bold.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/Sporting-Grotesque/cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c/fonts/SportingGrotesque-Regular.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Texturina",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Texturina",
+  "commit": "095dd0a927c9b096be56c3a53be20f1f94aa01fb",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina-ThinItalic.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/variable/Texturina-Italic%5Bopsz%2Cwght%5D.ttf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/variable/Texturina%5Bopsz%2Cwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Texturina 12pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Texturina",
+  "commit": "095dd0a927c9b096be56c3a53be20f1f94aa01fb",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina12pt-ThinItalic.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Texturina 72pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Texturina",
+  "commit": "095dd0a927c9b096be56c3a53be20f1f94aa01fb",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Black.otf"
+   },
+   {
+    "style": "Black Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-BlackItalic.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Bold.otf"
+   },
+   {
+    "style": "Bold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-BoldItalic.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-ExtraBoldItalic.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-ExtraLight.otf"
+   },
+   {
+    "style": "ExtraLight Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-ExtraLightItalic.otf"
+   },
+   {
+    "style": "Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Italic.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Light.otf"
+   },
+   {
+    "style": "Light Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-LightItalic.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Medium.otf"
+   },
+   {
+    "style": "Medium Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-MediumItalic.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-SemiBold.otf"
+   },
+   {
+    "style": "SemiBold Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-SemiBoldItalic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-Thin.otf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Texturina/095dd0a927c9b096be56c3a53be20f1f94aa01fb/fonts/otf/Texturina72pt-ThinItalic.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Trickster",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Trickster",
+  "commit": "751b1fa5fd5293614d0eb4df4962ec195fa243ab",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/variable/Truculenta%5Bopsz%2Cwdth%2Cwght%5D.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 12pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta12pt-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 12pt Condensed",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta12ptCondensed-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 12pt Expanded",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta12ptExpanded-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 72pt",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/Truculenta/fonts/otf/Truculenta72pt-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 72pt Condensed",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaCondensed/fonts/otf/Truculenta72ptCondensed-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta 72pt Expanded",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Black",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Black.otf"
+   },
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Bold.otf"
+   },
+   {
+    "style": "ExtraBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-ExtraBold.otf"
+   },
+   {
+    "style": "ExtraLight",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-ExtraLight.otf"
+   },
+   {
+    "style": "Light",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Light.otf"
+   },
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Medium.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Regular.otf"
+   },
+   {
+    "style": "SemiBold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-SemiBold.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/fonts/TruculentaExpanded/fonts/otf/Truculenta72ptExpanded-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Truculenta Original",
+  "fonderie": "Omnibus-Type",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/Omnibus-Type/Truculenta",
+  "commit": "20770af55368030c8e61d4a49e7094b691bd4391",
+  "fichiers": [
+   {
+    "style": "Bold",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/Truculenta-Original/otf/TruculentaOriginal-Bold.otf"
+   },
+   {
+    "style": "Dirty",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/Truculenta-Original/otf/TruculentaOriginal-Dirty.otf"
+   },
+   {
+    "style": "Regular",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/Truculenta-Original/otf/TruculentaOriginal-Regular.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/Omnibus-Type/Truculenta/20770af55368030c8e61d4a49e7094b691bd4391/Truculenta-Original/otf/TruculentaOriginal-Thin.otf"
+   }
+  ]
+ },
+ {
+  "nom": "Typefesse",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Typefesse",
+  "commit": "3a1d99ace34398547315e55dafb7263310148350",
+  "fichiers": [
+   {
+    "style": "Claire-Obscure",
+    "url": "https://raw.githubusercontent.com/velvetyne/Typefesse/3a1d99ace34398547315e55dafb7263310148350/Fonts/1-otf/Typefesse_Claire-Obscure.otf"
+   },
+   {
+    "style": "Pleine",
+    "url": "https://raw.githubusercontent.com/velvetyne/Typefesse/3a1d99ace34398547315e55dafb7263310148350/Fonts/1-otf/Typefesse_Pleine.otf"
+   }
+  ]
+ },
+ {
+  "nom": "VTF Victorianna",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Victorianna",
+  "commit": "4f23f75a6de0e8a6389e6d48fd642eed24c871ed",
+  "fichiers": [
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThin_Desktop_OTF/VTF%20victorianna%20thin%20talic.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThin_Desktop_OTF/VTF%20victorianna%20thin.otf"
+   },
+   {
+    "style": "Thin",
+    "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThint_Web/vtf_victorianna_thin-webfont.ttf"
+   },
+   {
+    "style": "Thin Italic",
+    "url": "https://raw.githubusercontent.com/velvetyne/Victorianna/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/fonts/VictoriannaThint_Web/vtf_victorianna_thin_talic-webfont.ttf"
+   }
+  ]
+ },
+ {
+  "nom": "vtf_hngl",
+  "fonderie": "Velvetyne",
+  "licence": "OFL-1.1",
+  "page": "https://github.com/velvetyne/Hangul",
+  "commit": "3f04defa470d19c76d82816aaf4ab18ce4c9f23a",
+  "fichiers": [
+   {
+    "style": "Medium",
+    "url": "https://raw.githubusercontent.com/velvetyne/Hangul/3f04defa470d19c76d82816aaf4ab18ce4c9f23a/fonts/hangul_Desktop_OTF/hngl.otf"
+   }
+  ]
+ }
+]
